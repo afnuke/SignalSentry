@@ -1,5 +1,9 @@
 # SignalSentry
 
+<iframe width="315" height="560" src="https://www.youtube.com/embed/Fdz5E3GIfgw" title="SignalSentry — How It Works" frameborder="0" allowfullscreen></iframe>
+
+[Watch on YouTube](https://youtube.com/shorts/Fdz5E3GIfgw)
+
 **Status: ALPHA — v0.3.4**
 
 > **SignalSentry needs root right now — we need tower data, and root is how it gets it. That lasts until the map system is built; once the map is up, the tower data can be shared.**
