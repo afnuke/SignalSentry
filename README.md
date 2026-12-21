@@ -6,6 +6,8 @@
 
 **Status: ALPHA — v0.3.4**
 
+**Tower map:** [afnuke.github.io/SignalSentry](https://afnuke.github.io/SignalSentry/) — the notebook's 219 towers as a registry and data page. Pins arrive with V0.5, which attaches the phone's own position to each shared sighting.
+
 > **SignalSentry needs root right now — we need tower data, and root is how it gets it. That lasts until the map system is built; once the map is up, the tower data can be shared.**
 
 ## What it is
