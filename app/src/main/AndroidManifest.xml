@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Radio telemetry via getAllCellInfo()/requestCellInfoUpdate() needs fine
+         location on modern Android. READ_PHONE_STATE was dropped in V0.1
+         (agent review 2026-10-13, item 8): it is not needed for cell info, and
+         the smaller permission ask is the more honest one. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- V0.3 background watch: the foreground service that keeps scanning
+         while the app is closed. FOREGROUND_SERVICE_LOCATION matches the
+         service's declared type (its whole job is location-derived radio
+         telemetry). POST_NOTIFICATIONS (Android 13+) lets its one quiet
+         persistent notification appear. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SignalSentry"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SignalSentry">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- V0.3: background scan service. Not exported; started only by the
+             app's own AUTO SCAN toggle. Location type: the service exists to
+             run location-permissioned cell scans on the user's interval. -->
+        <service
+            android:name=".SentryService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+    </application>
+
+</manifest>
