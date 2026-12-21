@@ -1,0 +1,2208 @@
+{
+ "meta": {
+  "exported_from": "SignalSentry app-private files on Bryan Lee's Pixel 7a",
+  "pulled_via": "Termux SSH bridge, root (su -c), read-only copy",
+  "history_records": 500,
+  "history_range_utc": [
+   "2026-12-20T16:03:24.388Z",
+   "2026-12-21T22:12:58.747Z"
+  ],
+  "known_towers": 219,
+  "total_scans_all_time": 8162,
+  "total_sessions": 6,
+  "history_cap_note": "scan_history.txt keeps only the newest 500 scans; the all-time scan counter lives in sentry_state.txt.",
+  "location_stored": false
+ },
+ "towers": [
+  {
+   "rat": "LTE",
+   "cell_id": 39350028,
+   "tac": 39168,
+   "enb_id": 153711,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171329,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 1,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171340,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171342,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 14,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171343,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 15,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171344,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171346,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 18,
+   "observations_in_history": 2,
+   "first_seen_in_history_utc": "2026-12-21T21:53:55.426Z",
+   "last_seen_in_history_utc": "2026-12-21T21:54:55.583Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171350,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171353,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171354,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171356,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 28,
+   "observations_in_history": 4,
+   "first_seen_in_history_utc": "2026-12-21T21:49:54.744Z",
+   "last_seen_in_history_utc": "2026-12-21T21:52:55.216Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171360,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 32,
+   "observations_in_history": 144,
+   "first_seen_in_history_utc": "2026-12-20T17:20:41.155Z",
+   "last_seen_in_history_utc": "2026-12-21T21:20:47.904Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171362,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 34,
+   "observations_in_history": 8,
+   "first_seen_in_history_utc": "2026-12-21T18:58:15.086Z",
+   "last_seen_in_history_utc": "2026-12-21T19:15:18.891Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171363,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 35,
+   "observations_in_history": 8,
+   "first_seen_in_history_utc": "2026-12-21T19:09:17.585Z",
+   "last_seen_in_history_utc": "2026-12-21T19:20:19.721Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171364,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39171366,
+   "tac": 39178,
+   "enb_id": 153013,
+   "sector_id": 38,
+   "observations_in_history": 295,
+   "first_seen_in_history_utc": "2026-12-20T16:03:24.388Z",
+   "last_seen_in_history_utc": "2026-12-21T21:47:54.406Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176195,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 3,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176208,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176214,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176224,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176226,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176228,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176230,
+   "tac": 39178,
+   "enb_id": 153032,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176451,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 3,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176460,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176466,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176470,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176476,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 28,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:04:57.806Z",
+   "last_seen_in_history_utc": "2026-12-21T22:04:57.806Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176480,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176482,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176483,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176484,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176486,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176490,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39176496,
+   "tac": 39178,
+   "enb_id": 153033,
+   "sector_id": 48,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181569,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 1,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181570,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 2,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181580,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181582,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 14,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181583,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 15,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181584,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181586,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 18,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:00:57.038Z",
+   "last_seen_in_history_utc": "2026-12-21T22:00:57.038Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181590,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181592,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181593,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181594,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181596,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181600,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39181606,
+   "tac": 39178,
+   "enb_id": 153053,
+   "sector_id": 38,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:05:57.920Z",
+   "last_seen_in_history_utc": "2026-12-21T22:05:57.920Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39182348,
+   "tac": 39178,
+   "enb_id": 153056,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39182354,
+   "tac": 39178,
+   "enb_id": 153056,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39182358,
+   "tac": 39178,
+   "enb_id": 153056,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39182364,
+   "tac": 39178,
+   "enb_id": 153056,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39183116,
+   "tac": 39178,
+   "enb_id": 153059,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39183119,
+   "tac": 39178,
+   "enb_id": 153059,
+   "sector_id": 15,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39183120,
+   "tac": 39178,
+   "enb_id": 153059,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39183122,
+   "tac": 39178,
+   "enb_id": 153059,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39203090,
+   "tac": 39178,
+   "enb_id": 153137,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39219980,
+   "tac": 39178,
+   "enb_id": 153203,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39219986,
+   "tac": 39178,
+   "enb_id": 153203,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39242508,
+   "tac": 39178,
+   "enb_id": 153291,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39242514,
+   "tac": 39178,
+   "enb_id": 153291,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247884,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247890,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247894,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247897,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247898,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247900,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 28,
+   "observations_in_history": 3,
+   "first_seen_in_history_utc": "2026-12-21T22:01:57.304Z",
+   "last_seen_in_history_utc": "2026-12-21T22:03:57.638Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39247910,
+   "tac": 39178,
+   "enb_id": 153312,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39256342,
+   "tac": 39178,
+   "enb_id": 153345,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39256344,
+   "tac": 39178,
+   "enb_id": 153345,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39256345,
+   "tac": 39178,
+   "enb_id": 153345,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39256348,
+   "tac": 39178,
+   "enb_id": 153345,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259674,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259676,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259680,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259682,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259684,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39259686,
+   "tac": 39178,
+   "enb_id": 153358,
+   "sector_id": 38,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T21:58:56.412Z",
+   "last_seen_in_history_utc": "2026-12-21T21:58:56.412Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296514,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 2,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296515,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 3,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296524,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296526,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 14,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296527,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 15,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296528,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296530,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296534,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296536,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296537,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296538,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296540,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 28,
+   "observations_in_history": 3,
+   "first_seen_in_history_utc": "2026-12-21T21:55:55.727Z",
+   "last_seen_in_history_utc": "2026-12-21T21:57:56.253Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296544,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296546,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296547,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39296548,
+   "tac": 39178,
+   "enb_id": 153502,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39304224,
+   "tac": 39178,
+   "enb_id": 153532,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39304227,
+   "tac": 39178,
+   "enb_id": 153532,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39305987,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 3,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39305996,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 12,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T21:21:48.197Z",
+   "last_seen_in_history_utc": "2026-12-21T21:21:48.197Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39305998,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 14,
+   "observations_in_history": 5,
+   "first_seen_in_history_utc": "2026-12-21T18:59:15.404Z",
+   "last_seen_in_history_utc": "2026-12-21T19:08:17.401Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39305999,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 15,
+   "observations_in_history": 2,
+   "first_seen_in_history_utc": "2026-12-21T19:04:16.595Z",
+   "last_seen_in_history_utc": "2026-12-21T19:06:16.954Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306002,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306006,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306010,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306012,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306016,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306018,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306019,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306020,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 36,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39306022,
+   "tac": 39178,
+   "enb_id": 153539,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309078,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309080,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309081,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309084,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309108,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 52,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309110,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 54,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309114,
+   "tac": 39178,
+   "enb_id": 153551,
+   "sector_id": 58,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39309586,
+   "tac": 39178,
+   "enb_id": 153553,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352078,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 14,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352082,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352086,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352092,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352096,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39352102,
+   "tac": 39178,
+   "enb_id": 153719,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39422250,
+   "tac": 39178,
+   "enb_id": 153993,
+   "sector_id": 42,
+   "observations_in_history": 10,
+   "first_seen_in_history_utc": "2026-12-21T21:10:45.395Z",
+   "last_seen_in_history_utc": "2026-12-21T21:19:47.731Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39422252,
+   "tac": 39178,
+   "enb_id": 153993,
+   "sector_id": 44,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39422256,
+   "tac": 39178,
+   "enb_id": 153993,
+   "sector_id": 48,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T21:24:48.783Z",
+   "last_seen_in_history_utc": "2026-12-21T21:24:48.783Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115969046,
+   "tac": 39178,
+   "enb_id": 453004,
+   "sector_id": 22,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:10:58.537Z",
+   "last_seen_in_history_utc": "2026-12-21T22:10:58.537Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115969052,
+   "tac": 39178,
+   "enb_id": 453004,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971370,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971373,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 45,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971374,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 46,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971376,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 48,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971390,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 62,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971392,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 64,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971393,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 65,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115971396,
+   "tac": 39178,
+   "enb_id": 453013,
+   "sector_id": 68,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T21:48:54.549Z",
+   "last_seen_in_history_utc": "2026-12-21T21:48:54.549Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115973142,
+   "tac": 39178,
+   "enb_id": 453020,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115973144,
+   "tac": 39178,
+   "enb_id": 453020,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115973148,
+   "tac": 39178,
+   "enb_id": 453020,
+   "sector_id": 28,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T21:59:56.721Z",
+   "last_seen_in_history_utc": "2026-12-21T21:59:56.721Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115974924,
+   "tac": 39178,
+   "enb_id": 453027,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115976244,
+   "tac": 39178,
+   "enb_id": 453032,
+   "sector_id": 52,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115976248,
+   "tac": 39178,
+   "enb_id": 453032,
+   "sector_id": 56,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115976250,
+   "tac": 39178,
+   "enb_id": 453032,
+   "sector_id": 58,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115979020,
+   "tac": 39178,
+   "enb_id": 453043,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115979026,
+   "tac": 39178,
+   "enb_id": 453043,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115979030,
+   "tac": 39178,
+   "enb_id": 453043,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115979036,
+   "tac": 39178,
+   "enb_id": 453043,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981842,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981846,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981852,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981856,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981862,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981866,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981868,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 44,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981869,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 45,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981872,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 48,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:04:37.915Z",
+   "last_seen_in_history_utc": "2026-12-21T22:04:37.915Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981876,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 52,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115981882,
+   "tac": 39178,
+   "enb_id": 453054,
+   "sector_id": 58,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982870,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982876,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982880,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982882,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982883,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 115982886,
+   "tac": 39178,
+   "enb_id": 453058,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116025612,
+   "tac": 39178,
+   "enb_id": 453225,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116025614,
+   "tac": 39178,
+   "enb_id": 453225,
+   "sector_id": 14,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116064524,
+   "tac": 39178,
+   "enb_id": 453377,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116064528,
+   "tac": 39178,
+   "enb_id": 453377,
+   "sector_id": 16,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116064530,
+   "tac": 39178,
+   "enb_id": 453377,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116090134,
+   "tac": 39178,
+   "enb_id": 453477,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116090138,
+   "tac": 39178,
+   "enb_id": 453477,
+   "sector_id": 26,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116090140,
+   "tac": 39178,
+   "enb_id": 453477,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116091946,
+   "tac": 39178,
+   "enb_id": 453484,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116096012,
+   "tac": 39178,
+   "enb_id": 453500,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109324,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 12,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:12:58.747Z",
+   "last_seen_in_history_utc": "2026-12-21T22:12:58.747Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109330,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 18,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109334,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 22,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:11:58.650Z",
+   "last_seen_in_history_utc": "2026-12-21T22:11:58.650Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109340,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109344,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109350,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 38,
+   "observations_in_history": 1,
+   "first_seen_in_history_utc": "2026-12-21T22:09:58.426Z",
+   "last_seen_in_history_utc": "2026-12-21T22:09:58.426Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109354,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109356,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 44,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116109360,
+   "tac": 39178,
+   "enb_id": 453552,
+   "sector_id": 48,
+   "observations_in_history": 3,
+   "first_seen_in_history_utc": "2026-12-21T22:06:58.018Z",
+   "last_seen_in_history_utc": "2026-12-21T22:08:58.299Z"
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128290,
+   "tac": 39178,
+   "enb_id": 453626,
+   "sector_id": 34,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128294,
+   "tac": 39178,
+   "enb_id": 453626,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128298,
+   "tac": 39178,
+   "enb_id": 453626,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128300,
+   "tac": 39178,
+   "enb_id": 453626,
+   "sector_id": 44,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128304,
+   "tac": 39178,
+   "enb_id": 453626,
+   "sector_id": 48,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128544,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128550,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128554,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 42,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128556,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 44,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128560,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 48,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128574,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 62,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128576,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 64,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116128580,
+   "tac": 39178,
+   "enb_id": 453627,
+   "sector_id": 68,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021708,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 12,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021711,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 15,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021718,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021721,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 25,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021728,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 193021731,
+   "tac": 39178,
+   "enb_id": 753991,
+   "sector_id": 35,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39173920,
+   "tac": 39188,
+   "enb_id": 153023,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39268886,
+   "tac": 39188,
+   "enb_id": 153394,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39268888,
+   "tac": 39188,
+   "enb_id": 153394,
+   "sector_id": 24,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39268892,
+   "tac": 39188,
+   "enb_id": 153394,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39268896,
+   "tac": 39188,
+   "enb_id": 153394,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39268902,
+   "tac": 39188,
+   "enb_id": 153394,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116048160,
+   "tac": 39188,
+   "enb_id": 453313,
+   "sector_id": 32,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116048166,
+   "tac": 39188,
+   "enb_id": 453313,
+   "sector_id": 38,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39174678,
+   "tac": 39196,
+   "enb_id": 153026,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39174684,
+   "tac": 39196,
+   "enb_id": 153026,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39304982,
+   "tac": 39196,
+   "enb_id": 153535,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39304988,
+   "tac": 39196,
+   "enb_id": 153535,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 39333654,
+   "tac": 39196,
+   "enb_id": 153647,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116058902,
+   "tac": 39196,
+   "enb_id": 453355,
+   "sector_id": 22,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 116058908,
+   "tac": 39196,
+   "enb_id": 453355,
+   "sector_id": 28,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  },
+  {
+   "rat": "LTE",
+   "cell_id": 264530377,
+   "tac": 39413,
+   "enb_id": 1033321,
+   "sector_id": 201,
+   "observations_in_history": 0,
+   "first_seen_in_history_utc": null,
+   "last_seen_in_history_utc": null
+  }
+ ]
+}

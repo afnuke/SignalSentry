@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalSentry Tower Map — the notebook, on a map scaffold</title>
+<meta name="description" content="Every tower SignalSentry has learned on Bryan Lee's Pixel 7a: identities, tracking areas, and scan activity — exactly as recorded. No coordinates exist yet, and this page says so instead of inventing them.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root {
+    --ink: #14202b;
+    --muted: #5a6b7a;
+    --line: #d8e0e7;
+    --card: #ffffff;
+    --bg: #eef2f5;
+    --accent: #0b6e4f;
+    --amber: #9a6a00;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 28px 18px 48px; }
+  header h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header p.sub { margin: 0 0 4px; color: var(--muted); font-size: 17px; }
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px; margin: 22px 0;
+  }
+  .stat {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .stat .n { font-size: 26px; font-weight: 700; }
+  .stat .l { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px; margin: 16px 0;
+  }
+  .card h2 { font-size: 19px; margin: 0 0 8px; }
+  .card p { margin: 6px 0; }
+  #map { height: 420px; border-radius: 8px; border: 1px solid var(--line); }
+  .map-note {
+    background: #fdf6e0; border: 1px solid #e6d48a; color: #5c4a00;
+    border-radius: 8px; padding: 12px 14px; margin-top: 12px; font-size: 15px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .tablebox { max-height: 430px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+  .verdict-secure { color: var(--accent); font-weight: 600; }
+  .verdict-watch { color: var(--amber); font-weight: 600; }
+  input[type="search"] {
+    width: 100%; padding: 10px 12px; font-size: 15px; margin: 4px 0 12px;
+    border: 1px solid var(--line); border-radius: 8px;
+  }
+  .downloads a { margin-right: 14px; }
+  a { color: #0b5394; }
+  footer {
+    color: var(--muted); font-size: 14px; margin-top: 26px;
+    border-top: 1px solid var(--line); padding-top: 14px;
+  }
+  .small { font-size: 13.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SignalSentry Tower Map</h1>
+    <p class="sub">Every tower SignalSentry has learned on one phone — its notebook,
+    published exactly as recorded.</p>
+    <p class="small">Data pulled from Bryan Lee's Pixel 7a, Dec 21, 2026. Field-by-field
+    definitions: <a href="data/data-dictionary.md">the data dictionary</a>.</p>
+  </header>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="card">
+    <h2>The map</h2>
+    <div id="map"></div>
+    <div class="map-note">
+      <strong>No tower positions — yet, and on purpose.</strong>
+      SignalSentry V0.3.4 records <em>which</em> towers the phone saw, never
+      <em>where</em> they are: the app has never stored a coordinate, so this map
+      carries no markers rather than guessed ones. Plotting real points starts
+      when phones share observations with their own position attached — the
+      V0.4 share format reserves the field, and the collection endpoint is
+      map phase 2. Until then, what the data honestly supports is the
+      registry below: 219 tower identities, grouped by tracking area, with
+      their scan activity.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Towers by tracking area (TAC)</h2>
+    <p class="small">A TAC is a carrier's geographic paging area. Towers sharing an
+    LTE eNB ID are sectors of the same physical site.</p>
+    <div id="tac-summary"></div>
+  </div>
+
+  <div class="card">
+    <h2>Tower registry — every known tower</h2>
+    <input type="search" id="tower-filter" placeholder="Filter by cell ID, eNB ID, or TAC…">
+    <div class="tablebox">
+      <table>
+        <thead>
+          <tr>
+            <th>Radio</th><th class="num">Cell ID</th><th class="num">eNB (site) ID</th>
+            <th class="num">Sector</th><th class="num">TAC</th>
+            <th class="num">Scans in window</th><th>Last seen in window (UTC)</th>
+          </tr>
+        </thead>
+        <tbody id="tower-rows"></tbody>
+      </table>
+    </div>
+    <p class="small" id="tower-count"></p>
+  </div>
+
+  <div class="card">
+    <h2>Latest observations</h2>
+    <p class="small">The newest 50 of the 500 scans in the exported history window
+    (the app keeps the newest 500; the all-time counter above is the full record).</p>
+    <div class="tablebox">
+      <table>
+        <thead>
+          <tr>
+            <th>Time (UTC)</th><th class="num">Serving cell</th><th class="num">TAC</th>
+            <th class="num">Neighbors</th><th>Verdict</th><th>Note</th>
+          </tr>
+        </thead>
+        <tbody id="obs-rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card downloads">
+    <h2>Take the data</h2>
+    <p>
+      <a href="data/towers.csv">towers.csv</a>
+      <a href="data/observations.csv">observations.csv</a>
+      <a href="data/towers.json">towers.json</a>
+      <a href="data/observations.json">observations.json</a>
+      <a href="data/data-dictionary.md">data-dictionary.md</a>
+    </p>
+    <p class="small">Exports generated from the phone's own files by
+    <code>export_from_phone_dump.py</code>; raw source files are kept with the export.</p>
+  </div>
+
+  <footer>
+    <p><strong>The honest limit:</strong> this page plots no tower locations because
+    none exist in the source data — SignalSentry through V0.3.4 stored tower
+    identities, times, neighbor counts, and verdicts, and never a latitude or
+    longitude (its own, or any tower's). Any map that showed these towers as
+    points today would be making the points up.</p>
+    <p>SignalSentry is alpha software. Built by Bryan Lee (Afnuke), in AI collaboration.</p>
+  </footer>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data/data.js"></script>
+<script>
+(function () {
+  var meta = window.SS_META || {};
+  var towers = window.SS_TOWERS || [];
+  var obs = window.SS_OBSERVATIONS || [];
+
+  // --- stats strip -----------------------------------------------------
+  function fmtRange(r) {
+    if (!r || !r[0]) return "—";
+    return r[0].slice(0, 10) + " → " + r[1].slice(0, 10);
+  }
+  var stats = [
+    [meta.known_towers, "known towers in the notebook"],
+    [meta.total_scans_all_time, "scans all time (6 sessions)"],
+    [meta.history_records, "observations in this export"],
+    [fmtRange(meta.history_range_utc), "history window (UTC)"]
+  ];
+  document.getElementById("stats").innerHTML = stats.map(function (s) {
+    return '<div class="stat"><div class="n">' + s[0] + '</div><div class="l">' + s[1] + "</div></div>";
+  }).join("");
+
+  // --- map -------------------------------------------------------------
+  // Scaffold only: no markers, because no coordinates exist in the data.
+  // Centered on the continental US as a neutral opening view — the view
+  // is a starting frame, not a claim about where any tower is.
+  var map = L.map("map").setView([39.5, -98.35], 4);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  // --- TAC summary ------------------------------------------------------
+  var byTac = {};
+  towers.forEach(function (t) {
+    var k = String(t.tac);
+    if (!byTac[k]) byTac[k] = { towers: 0, sites: {}, scans: 0 };
+    byTac[k].towers++;
+    if (t.enb_id !== null && t.enb_id !== undefined) byTac[k].sites[t.enb_id] = true;
+    byTac[k].scans += t.observations_in_history || 0;
+  });
+  var tacRows = Object.keys(byTac).sort().map(function (k) {
+    var v = byTac[k];
+    return "<tr><td class='num'>" + k + "</td><td class='num'>" + v.towers +
+      "</td><td class='num'>" + Object.keys(v.sites).length +
+      "</td><td class='num'>" + v.scans + "</td></tr>";
+  }).join("");
+  document.getElementById("tac-summary").innerHTML =
+    "<table><thead><tr><th class='num'>TAC</th><th class='num'>Towers</th>" +
+    "<th class='num'>Distinct sites (eNB IDs)</th><th class='num'>Scans in window</th></tr></thead>" +
+    "<tbody>" + tacRows + "</tbody></table>";
+
+  // --- tower registry ---------------------------------------------------
+  function towerRow(t) {
+    return "<tr><td>" + t.rat + "</td><td class='num'>" + t.cell_id +
+      "</td><td class='num'>" + (t.enb_id == null ? "—" : t.enb_id) +
+      "</td><td class='num'>" + (t.sector_id == null ? "—" : t.sector_id) +
+      "</td><td class='num'>" + t.tac +
+      "</td><td class='num'>" + t.observations_in_history +
+      "</td><td>" + (t.last_seen_in_history_utc || "—") + "</td></tr>";
+  }
+  var tbody = document.getElementById("tower-rows");
+  function renderTowers(list) {
+    tbody.innerHTML = list.map(towerRow).join("");
+    document.getElementById("tower-count").textContent =
+      "Showing " + list.length + " of " + towers.length + " towers.";
+  }
+  renderTowers(towers);
+  document.getElementById("tower-filter").addEventListener("input", function (e) {
+    var q = e.target.value.trim();
+    if (!q) { renderTowers(towers); return; }
+    renderTowers(towers.filter(function (t) {
+      return String(t.cell_id).indexOf(q) >= 0 ||
+             String(t.enb_id).indexOf(q) >= 0 ||
+             String(t.tac).indexOf(q) >= 0;
+    }));
+  });
+
+  // --- latest observations ----------------------------------------------
+  var latest = obs.slice(-50).reverse();
+  document.getElementById("obs-rows").innerHTML = latest.map(function (o) {
+    var cls = o.verdict === "SECURE" ? "verdict-secure" : "verdict-watch";
+    return "<tr><td>" + o.timestamp_utc.replace("T", " ").replace("Z", "") +
+      "</td><td class='num'>" + o.cell_id + "</td><td class='num'>" + o.tac +
+      "</td><td class='num'>" + o.neighbor_count +
+      "</td><td class='" + cls + "'>" + o.verdict + "</td><td>" + o.note + "</td></tr>";
+  }).join("");
+})();
+</script>
+</body>
+</html>

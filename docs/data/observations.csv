@@ -1,0 +1,501 @@
+timestamp_ms,timestamp_utc,radio_label,rat,cell_id,tac,enb_id,sector_id,neighbor_count,verdict,note
+1797782604388,2026-12-20T16:03:24.388Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 60 straight scan(s)"
+1797782664565,2026-12-20T16:04:24.565Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 61 straight scan(s)"
+1797782724645,2026-12-20T16:05:24.645Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 62 straight scan(s)"
+1797782784813,2026-12-20T16:06:24.813Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 63 straight scan(s)"
+1797782844884,2026-12-20T16:07:24.884Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 64 straight scan(s)"
+1797782905046,2026-12-20T16:08:25.046Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 65 straight scan(s)"
+1797782965160,2026-12-20T16:09:25.160Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 66 straight scan(s)"
+1797783025273,2026-12-20T16:10:25.273Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 67 straight scan(s)"
+1797783085406,2026-12-20T16:11:25.406Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 68 straight scan(s)"
+1797783145570,2026-12-20T16:12:25.570Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 69 straight scan(s)"
+1797783205717,2026-12-20T16:13:25.717Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 70 straight scan(s)"
+1797783265837,2026-12-20T16:14:25.837Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 71 straight scan(s)"
+1797783326012,2026-12-20T16:15:26.012Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 72 straight scan(s)"
+1797783386112,2026-12-20T16:16:26.112Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 73 straight scan(s)"
+1797783446224,2026-12-20T16:17:26.224Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 74 straight scan(s)"
+1797783506334,2026-12-20T16:18:26.334Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 75 straight scan(s)"
+1797783566586,2026-12-20T16:19:26.586Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 76 straight scan(s)"
+1797783626670,2026-12-20T16:20:26.670Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 77 straight scan(s)"
+1797783686762,2026-12-20T16:21:26.762Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 78 straight scan(s)"
+1797783746891,2026-12-20T16:22:26.891Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 79 straight scan(s)"
+1797783807039,2026-12-20T16:23:27.039Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 80 straight scan(s)"
+1797783867165,2026-12-20T16:24:27.165Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 81 straight scan(s)"
+1797783927394,2026-12-20T16:25:27.394Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 82 straight scan(s)"
+1797783987613,2026-12-20T16:26:27.613Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 83 straight scan(s)"
+1797784047835,2026-12-20T16:27:27.835Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 84 straight scan(s)"
+1797784108097,2026-12-20T16:28:28.097Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 85 straight scan(s)"
+1797784168351,2026-12-20T16:29:28.351Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 86 straight scan(s)"
+1797784228591,2026-12-20T16:30:28.591Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 87 straight scan(s)"
+1797784288781,2026-12-20T16:31:28.781Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 88 straight scan(s)"
+1797784349067,2026-12-20T16:32:29.067Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 89 straight scan(s)"
+1797784409354,2026-12-20T16:33:29.354Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 90 straight scan(s)"
+1797784469643,2026-12-20T16:34:29.643Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 91 straight scan(s)"
+1797784529791,2026-12-20T16:35:29.791Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 92 straight scan(s)"
+1797784589918,2026-12-20T16:36:29.918Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 93 straight scan(s)"
+1797784650198,2026-12-20T16:37:30.198Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 94 straight scan(s)"
+1797784710487,2026-12-20T16:38:30.487Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 95 straight scan(s)"
+1797784770555,2026-12-20T16:39:30.555Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 96 straight scan(s)"
+1797784830739,2026-12-20T16:40:30.739Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 97 straight scan(s)"
+1797784890966,2026-12-20T16:41:30.966Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797784951225,2026-12-20T16:42:31.225Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785011504,2026-12-20T16:43:31.504Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785071752,2026-12-20T16:44:31.752Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785131959,2026-12-20T16:45:31.959Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785192247,2026-12-20T16:46:32.247Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785252527,2026-12-20T16:47:32.527Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785312776,2026-12-20T16:48:32.776Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785373089,2026-12-20T16:49:33.089Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785433303,2026-12-20T16:50:33.303Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797785493565,2026-12-20T16:51:33.565Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797785553817,2026-12-20T16:52:33.817Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785614063,2026-12-20T16:53:34.063Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785674357,2026-12-20T16:54:34.357Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785734613,2026-12-20T16:55:34.613Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785794834,2026-12-20T16:56:34.834Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785855097,2026-12-20T16:57:35.097Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785915404,2026-12-20T16:58:35.404Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797785975659,2026-12-20T16:59:35.659Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786035859,2026-12-20T17:00:35.859Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786096126,2026-12-20T17:01:36.126Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786156391,2026-12-20T17:02:36.391Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786216616,2026-12-20T17:03:36.616Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786276865,2026-12-20T17:04:36.865Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786337195,2026-12-20T17:05:37.195Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786397414,2026-12-20T17:06:37.414Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786457676,2026-12-20T17:07:37.676Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786517865,2026-12-20T17:08:37.865Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786578159,2026-12-20T17:09:38.159Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786638446,2026-12-20T17:10:38.446Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786698757,2026-12-20T17:11:38.757Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786758936,2026-12-20T17:12:38.936Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786819258,2026-12-20T17:13:39.258Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786879502,2026-12-20T17:14:39.502Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797786939791,2026-12-20T17:15:39.791Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787000035,2026-12-20T17:16:40.035Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787060319,2026-12-20T17:17:40.319Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787120671,2026-12-20T17:18:40.671Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787180869,2026-12-20T17:19:40.869Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787241155,2026-12-20T17:20:41.155Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787301455,2026-12-20T17:21:41.455Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787361742,2026-12-20T17:22:41.742Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787421933,2026-12-20T17:23:41.933Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787482213,2026-12-20T17:24:42.213Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787542511,2026-12-20T17:25:42.511Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787602799,2026-12-20T17:26:42.799Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787663024,2026-12-20T17:27:43.024Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787723341,2026-12-20T17:28:43.341Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787783626,2026-12-20T17:29:43.626Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787843850,2026-12-20T17:30:43.850Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787904076,2026-12-20T17:31:44.076Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797787964379,2026-12-20T17:32:44.379Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788024648,2026-12-20T17:33:44.648Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788084879,2026-12-20T17:34:44.879Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788145133,2026-12-20T17:35:45.133Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788205437,2026-12-20T17:36:45.437Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788265722,2026-12-20T17:37:45.722Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788325922,2026-12-20T17:38:45.922Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788386212,2026-12-20T17:39:46.212Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788446498,2026-12-20T17:40:46.498Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788506776,2026-12-20T17:41:46.776Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788566932,2026-12-20T17:42:46.932Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788627208,2026-12-20T17:43:47.208Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788687475,2026-12-20T17:44:47.475Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788747783,2026-12-20T17:45:47.783Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788807968,2026-12-20T17:46:47.968Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788868235,2026-12-20T17:47:48.235Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788928517,2026-12-20T17:48:48.517Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797788988801,2026-12-20T17:49:48.801Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797789049040,2026-12-20T17:50:49.040Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797789109300,2026-12-20T17:51:49.300Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797789169617,2026-12-20T17:52:49.617Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797789229904,2026-12-20T17:53:49.904Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797789290123,2026-12-20T17:54:50.123Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797789350448,2026-12-20T17:55:50.448Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797789410751,2026-12-20T17:56:50.751Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797789470983,2026-12-20T17:57:50.983Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797789531266,2026-12-20T17:58:51.266Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797789591533,2026-12-20T17:59:51.533Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797789651847,2026-12-20T18:00:51.847Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797789712100,2026-12-20T18:01:52.100Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 9 straight scan(s)"
+1797789772364,2026-12-20T18:02:52.364Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 10 straight scan(s)"
+1797789832623,2026-12-20T18:03:52.623Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 11 straight scan(s)"
+1797789892931,2026-12-20T18:04:52.931Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 12 straight scan(s)"
+1797789953189,2026-12-20T18:05:53.189Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 13 straight scan(s)"
+1797790013456,2026-12-20T18:06:53.456Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 14 straight scan(s)"
+1797790073754,2026-12-20T18:07:53.754Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 15 straight scan(s)"
+1797790133981,2026-12-20T18:08:53.981Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 16 straight scan(s)"
+1797790194157,2026-12-20T18:09:54.157Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 17 straight scan(s)"
+1797790254443,2026-12-20T18:10:54.443Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 18 straight scan(s)"
+1797790314688,2026-12-20T18:11:54.688Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 19 straight scan(s)"
+1797790374860,2026-12-20T18:12:54.860Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797790434957,2026-12-20T18:13:54.957Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797790495078,2026-12-20T18:14:55.078Z,4G (LTE),LTE,39171360,39178,153013,32,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797790555270,2026-12-20T18:15:55.270Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797790615429,2026-12-20T18:16:55.429Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797790675689,2026-12-20T18:17:55.689Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797790735817,2026-12-20T18:18:55.817Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797869383448,2026-12-21T16:09:43.448Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797869443250,2026-12-21T16:10:43.250Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797869503443,2026-12-21T16:11:43.443Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797869563702,2026-12-21T16:12:43.702Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797869623882,2026-12-21T16:13:43.882Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797869684042,2026-12-21T16:14:44.042Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797869744201,2026-12-21T16:15:44.201Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797869804364,2026-12-21T16:16:44.364Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797869864560,2026-12-21T16:17:44.560Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 9 straight scan(s)"
+1797869924727,2026-12-21T16:18:44.727Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 10 straight scan(s)"
+1797869984888,2026-12-21T16:19:44.888Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 11 straight scan(s)"
+1797870045067,2026-12-21T16:20:45.067Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 12 straight scan(s)"
+1797870105228,2026-12-21T16:21:45.228Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 13 straight scan(s)"
+1797870165399,2026-12-21T16:22:45.399Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 14 straight scan(s)"
+1797870225492,2026-12-21T16:23:45.492Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 15 straight scan(s)"
+1797870285664,2026-12-21T16:24:45.664Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 16 straight scan(s)"
+1797870345794,2026-12-21T16:25:45.794Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 17 straight scan(s)"
+1797870405935,2026-12-21T16:26:45.935Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 18 straight scan(s)"
+1797870466085,2026-12-21T16:27:46.085Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 19 straight scan(s)"
+1797870526251,2026-12-21T16:28:46.251Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 20 straight scan(s)"
+1797870586408,2026-12-21T16:29:46.408Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 21 straight scan(s)"
+1797870646609,2026-12-21T16:30:46.609Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 22 straight scan(s)"
+1797870706740,2026-12-21T16:31:46.740Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 23 straight scan(s)"
+1797870766919,2026-12-21T16:32:46.919Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 24 straight scan(s)"
+1797870827089,2026-12-21T16:33:47.089Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 25 straight scan(s)"
+1797870887170,2026-12-21T16:34:47.170Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 26 straight scan(s)"
+1797870947336,2026-12-21T16:35:47.336Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 27 straight scan(s)"
+1797871007540,2026-12-21T16:36:47.540Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 28 straight scan(s)"
+1797871067662,2026-12-21T16:37:47.662Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 29 straight scan(s)"
+1797871127880,2026-12-21T16:38:47.880Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 30 straight scan(s)"
+1797871187995,2026-12-21T16:39:47.995Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 31 straight scan(s)"
+1797871248163,2026-12-21T16:40:48.163Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 32 straight scan(s)"
+1797871308353,2026-12-21T16:41:48.353Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 33 straight scan(s)"
+1797871368505,2026-12-21T16:42:48.505Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 34 straight scan(s)"
+1797871428659,2026-12-21T16:43:48.659Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 35 straight scan(s)"
+1797871488840,2026-12-21T16:44:48.840Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 36 straight scan(s)"
+1797871549006,2026-12-21T16:45:49.006Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 37 straight scan(s)"
+1797871609156,2026-12-21T16:46:49.156Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 38 straight scan(s)"
+1797871669355,2026-12-21T16:47:49.355Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 39 straight scan(s)"
+1797871729513,2026-12-21T16:48:49.513Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 40 straight scan(s)"
+1797871789633,2026-12-21T16:49:49.633Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 41 straight scan(s)"
+1797871849891,2026-12-21T16:50:49.891Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 42 straight scan(s)"
+1797871910083,2026-12-21T16:51:50.083Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 43 straight scan(s)"
+1797871970303,2026-12-21T16:52:50.303Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 44 straight scan(s)"
+1797872030570,2026-12-21T16:53:50.570Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 45 straight scan(s)"
+1797872090755,2026-12-21T16:54:50.755Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 46 straight scan(s)"
+1797872150934,2026-12-21T16:55:50.934Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 47 straight scan(s)"
+1797872211198,2026-12-21T16:56:51.198Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 48 straight scan(s)"
+1797872271443,2026-12-21T16:57:51.443Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 49 straight scan(s)"
+1797872331648,2026-12-21T16:58:51.648Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 50 straight scan(s)"
+1797872391860,2026-12-21T16:59:51.860Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 51 straight scan(s)"
+1797872452156,2026-12-21T17:00:52.156Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 52 straight scan(s)"
+1797872512322,2026-12-21T17:01:52.322Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 53 straight scan(s)"
+1797872572598,2026-12-21T17:02:52.598Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 54 straight scan(s)"
+1797872632790,2026-12-21T17:03:52.790Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 55 straight scan(s)"
+1797872693033,2026-12-21T17:04:53.033Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 56 straight scan(s)"
+1797872753265,2026-12-21T17:05:53.265Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 57 straight scan(s)"
+1797872813472,2026-12-21T17:06:53.472Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 58 straight scan(s)"
+1797872873699,2026-12-21T17:07:53.699Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 59 straight scan(s)"
+1797872933944,2026-12-21T17:08:53.944Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 60 straight scan(s)"
+1797872994136,2026-12-21T17:09:54.136Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 61 straight scan(s)"
+1797873054415,2026-12-21T17:10:54.415Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 62 straight scan(s)"
+1797873114580,2026-12-21T17:11:54.580Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 63 straight scan(s)"
+1797873174848,2026-12-21T17:12:54.848Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 64 straight scan(s)"
+1797873235034,2026-12-21T17:13:55.034Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 65 straight scan(s)"
+1797873295264,2026-12-21T17:14:55.264Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 66 straight scan(s)"
+1797873355548,2026-12-21T17:15:55.548Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 67 straight scan(s)"
+1797873415749,2026-12-21T17:16:55.749Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 68 straight scan(s)"
+1797873475938,2026-12-21T17:17:55.938Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 69 straight scan(s)"
+1797873536153,2026-12-21T17:18:56.153Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 70 straight scan(s)"
+1797873596325,2026-12-21T17:19:56.325Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 71 straight scan(s)"
+1797873656578,2026-12-21T17:20:56.578Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 72 straight scan(s)"
+1797873716789,2026-12-21T17:21:56.789Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 73 straight scan(s)"
+1797873777005,2026-12-21T17:22:57.005Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 74 straight scan(s)"
+1797873837201,2026-12-21T17:23:57.201Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 75 straight scan(s)"
+1797873897529,2026-12-21T17:24:57.529Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 76 straight scan(s)"
+1797873957756,2026-12-21T17:25:57.756Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 77 straight scan(s)"
+1797874017989,2026-12-21T17:26:57.989Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 78 straight scan(s)"
+1797874078259,2026-12-21T17:27:58.259Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 79 straight scan(s)"
+1797874138445,2026-12-21T17:28:58.445Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 80 straight scan(s)"
+1797874198645,2026-12-21T17:29:58.645Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 81 straight scan(s)"
+1797874258931,2026-12-21T17:30:58.931Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 82 straight scan(s)"
+1797874319165,2026-12-21T17:31:59.165Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 83 straight scan(s)"
+1797874379389,2026-12-21T17:32:59.389Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 84 straight scan(s)"
+1797874439574,2026-12-21T17:33:59.574Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 85 straight scan(s)"
+1797874499825,2026-12-21T17:34:59.825Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 86 straight scan(s)"
+1797874560009,2026-12-21T17:36:00.009Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 87 straight scan(s)"
+1797874620198,2026-12-21T17:37:00.198Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 88 straight scan(s)"
+1797874680454,2026-12-21T17:38:00.454Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 89 straight scan(s)"
+1797874740827,2026-12-21T17:39:00.827Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 90 straight scan(s)"
+1797874800967,2026-12-21T17:40:00.967Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 91 straight scan(s)"
+1797874861148,2026-12-21T17:41:01.148Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 92 straight scan(s)"
+1797874921364,2026-12-21T17:42:01.364Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 93 straight scan(s)"
+1797874981583,2026-12-21T17:43:01.583Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 94 straight scan(s)"
+1797875041812,2026-12-21T17:44:01.812Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 95 straight scan(s)"
+1797875102019,2026-12-21T17:45:02.019Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 96 straight scan(s)"
+1797875162245,2026-12-21T17:46:02.245Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 97 straight scan(s)"
+1797875222475,2026-12-21T17:47:02.475Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 98 straight scan(s)"
+1797875282662,2026-12-21T17:48:02.662Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 99 straight scan(s)"
+1797875342881,2026-12-21T17:49:02.881Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 100 straight scan(s)"
+1797875403077,2026-12-21T17:50:03.077Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 101 straight scan(s)"
+1797875463323,2026-12-21T17:51:03.323Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 102 straight scan(s)"
+1797875523457,2026-12-21T17:52:03.457Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 103 straight scan(s)"
+1797875583607,2026-12-21T17:53:03.607Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 104 straight scan(s)"
+1797875643771,2026-12-21T17:54:03.771Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 105 straight scan(s)"
+1797875703913,2026-12-21T17:55:03.913Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 106 straight scan(s)"
+1797875764087,2026-12-21T17:56:04.087Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 107 straight scan(s)"
+1797875824228,2026-12-21T17:57:04.228Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 108 straight scan(s)"
+1797875884466,2026-12-21T17:58:04.466Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 109 straight scan(s)"
+1797875944605,2026-12-21T17:59:04.605Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 110 straight scan(s)"
+1797876004763,2026-12-21T18:00:04.763Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 111 straight scan(s)"
+1797876064905,2026-12-21T18:01:04.905Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 112 straight scan(s)"
+1797876125088,2026-12-21T18:02:05.088Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 113 straight scan(s)"
+1797876185189,2026-12-21T18:03:05.189Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 114 straight scan(s)"
+1797876245356,2026-12-21T18:04:05.356Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 115 straight scan(s)"
+1797876305545,2026-12-21T18:05:05.545Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 116 straight scan(s)"
+1797876365655,2026-12-21T18:06:05.655Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 117 straight scan(s)"
+1797876425876,2026-12-21T18:07:05.876Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 118 straight scan(s)"
+1797876486023,2026-12-21T18:08:06.023Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 119 straight scan(s)"
+1797876546207,2026-12-21T18:09:06.207Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 120 straight scan(s)"
+1797876606348,2026-12-21T18:10:06.348Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 121 straight scan(s)"
+1797876666466,2026-12-21T18:11:06.466Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 122 straight scan(s)"
+1797876726627,2026-12-21T18:12:06.627Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 123 straight scan(s)"
+1797876786787,2026-12-21T18:13:06.787Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 124 straight scan(s)"
+1797876846948,2026-12-21T18:14:06.948Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 125 straight scan(s)"
+1797876907118,2026-12-21T18:15:07.118Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 126 straight scan(s)"
+1797876967267,2026-12-21T18:16:07.267Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 127 straight scan(s)"
+1797877027414,2026-12-21T18:17:07.414Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 128 straight scan(s)"
+1797877087576,2026-12-21T18:18:07.576Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 129 straight scan(s)"
+1797877147764,2026-12-21T18:19:07.764Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 130 straight scan(s)"
+1797877207949,2026-12-21T18:20:07.949Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 131 straight scan(s)"
+1797877268099,2026-12-21T18:21:08.099Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 132 straight scan(s)"
+1797877328276,2026-12-21T18:22:08.276Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 133 straight scan(s)"
+1797877388384,2026-12-21T18:23:08.384Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 134 straight scan(s)"
+1797877448524,2026-12-21T18:24:08.524Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 135 straight scan(s)"
+1797877508690,2026-12-21T18:25:08.690Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 136 straight scan(s)"
+1797877568868,2026-12-21T18:26:08.868Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 137 straight scan(s)"
+1797877629019,2026-12-21T18:27:09.019Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 138 straight scan(s)"
+1797877689209,2026-12-21T18:28:09.209Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 139 straight scan(s)"
+1797877749373,2026-12-21T18:29:09.373Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 140 straight scan(s)"
+1797877809514,2026-12-21T18:30:09.514Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 141 straight scan(s)"
+1797877869666,2026-12-21T18:31:09.666Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 142 straight scan(s)"
+1797877929843,2026-12-21T18:32:09.843Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 143 straight scan(s)"
+1797877989977,2026-12-21T18:33:09.977Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 144 straight scan(s)"
+1797878050179,2026-12-21T18:34:10.179Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 145 straight scan(s)"
+1797878110326,2026-12-21T18:35:10.326Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 146 straight scan(s)"
+1797878170476,2026-12-21T18:36:10.476Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 147 straight scan(s)"
+1797878230656,2026-12-21T18:37:10.656Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 148 straight scan(s)"
+1797878290800,2026-12-21T18:38:10.800Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 149 straight scan(s)"
+1797878350953,2026-12-21T18:39:10.953Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 150 straight scan(s)"
+1797878411153,2026-12-21T18:40:11.153Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 151 straight scan(s)"
+1797878471417,2026-12-21T18:41:11.417Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 152 straight scan(s)"
+1797878531606,2026-12-21T18:42:11.606Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 153 straight scan(s)"
+1797878591754,2026-12-21T18:43:11.754Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797878651784,2026-12-21T18:44:11.784Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797878712071,2026-12-21T18:45:12.071Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797878772302,2026-12-21T18:46:12.302Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797878832576,2026-12-21T18:47:12.576Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797878892701,2026-12-21T18:48:12.701Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797878952930,2026-12-21T18:49:12.930Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797879013152,2026-12-21T18:50:13.152Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797879073450,2026-12-21T18:51:13.450Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797879133689,2026-12-21T18:52:13.689Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797879193816,2026-12-21T18:53:13.816Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797879254042,2026-12-21T18:54:14.042Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797879314323,2026-12-21T18:55:14.323Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797879374803,2026-12-21T18:56:14.803Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797879434837,2026-12-21T18:57:14.837Z,4G (LTE),LTE,39171366,39178,153013,38,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879495086,2026-12-21T18:58:15.086Z,4G (LTE),LTE,39171362,39178,153013,34,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879555404,2026-12-21T18:59:15.404Z,4G (LTE),LTE,39305998,39178,153539,14,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879615753,2026-12-21T19:00:15.753Z,4G (LTE),LTE,39305998,39178,153539,14,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879676011,2026-12-21T19:01:16.011Z,4G (LTE),LTE,39305998,39178,153539,14,10,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879736271,2026-12-21T19:02:16.271Z,4G (LTE),LTE,39171362,39178,153013,34,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879796465,2026-12-21T19:03:16.465Z,4G (LTE),LTE,39171362,39178,153013,34,11,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879856595,2026-12-21T19:04:16.595Z,4G (LTE),LTE,39305999,39178,153539,15,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879916749,2026-12-21T19:05:16.749Z,4G (LTE),LTE,39305998,39178,153539,14,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797879976954,2026-12-21T19:06:16.954Z,4G (LTE),LTE,39305999,39178,153539,15,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880037123,2026-12-21T19:07:17.123Z,4G (LTE),LTE,39171362,39178,153013,34,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880097401,2026-12-21T19:08:17.401Z,4G (LTE),LTE,39305998,39178,153539,14,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797880157585,2026-12-21T19:09:17.585Z,4G (LTE),LTE,39171363,39178,153013,35,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797880217759,2026-12-21T19:10:17.759Z,4G (LTE),LTE,39171363,39178,153013,35,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880278138,2026-12-21T19:11:18.138Z,4G (LTE),LTE,39171363,39178,153013,35,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880338346,2026-12-21T19:12:18.346Z,4G (LTE),LTE,39171362,39178,153013,34,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797880398536,2026-12-21T19:13:18.536Z,4G (LTE),LTE,39171362,39178,153013,34,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880458760,2026-12-21T19:14:18.760Z,4G (LTE),LTE,39171362,39178,153013,34,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797880518891,2026-12-21T19:15:18.891Z,4G (LTE),LTE,39171362,39178,153013,34,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880579076,2026-12-21T19:16:19.076Z,4G (LTE),LTE,39171363,39178,153013,35,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880639225,2026-12-21T19:17:19.225Z,4G (LTE),LTE,39171363,39178,153013,35,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880699378,2026-12-21T19:18:19.378Z,4G (LTE),LTE,39171363,39178,153013,35,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880759603,2026-12-21T19:19:19.603Z,4G (LTE),LTE,39171363,39178,153013,35,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880819721,2026-12-21T19:20:19.721Z,4G (LTE),LTE,39171363,39178,153013,35,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797880879880,2026-12-21T19:21:19.880Z,4G (LTE),LTE,39171360,39178,153013,32,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797880940049,2026-12-21T19:22:20.049Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797881000196,2026-12-21T19:23:20.196Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797881060387,2026-12-21T19:24:20.387Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797881120596,2026-12-21T19:25:20.596Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797881180902,2026-12-21T19:26:20.902Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797881241169,2026-12-21T19:27:21.169Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797881301452,2026-12-21T19:28:21.452Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797881361715,2026-12-21T19:29:21.715Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797881421984,2026-12-21T19:30:21.984Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 9 straight scan(s)"
+1797881482230,2026-12-21T19:31:22.230Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 10 straight scan(s)"
+1797881542497,2026-12-21T19:32:22.497Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 11 straight scan(s)"
+1797881602706,2026-12-21T19:33:22.706Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 12 straight scan(s)"
+1797881662879,2026-12-21T19:34:22.879Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 13 straight scan(s)"
+1797881723107,2026-12-21T19:35:23.107Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 14 straight scan(s)"
+1797881783281,2026-12-21T19:36:23.281Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797881843504,2026-12-21T19:37:23.504Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797881903711,2026-12-21T19:38:23.711Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797881963935,2026-12-21T19:39:23.935Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882024130,2026-12-21T19:40:24.130Z,4G (LTE),LTE,39171360,39178,153013,32,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882084294,2026-12-21T19:41:24.294Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882144424,2026-12-21T19:42:24.424Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882204629,2026-12-21T19:43:24.629Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882264815,2026-12-21T19:44:24.815Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882324957,2026-12-21T19:45:24.957Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882385108,2026-12-21T19:46:25.108Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882445297,2026-12-21T19:47:25.297Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882505496,2026-12-21T19:48:25.496Z,4G (LTE),LTE,39171360,39178,153013,32,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882565675,2026-12-21T19:49:25.675Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882625862,2026-12-21T19:50:25.862Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882686001,2026-12-21T19:51:26.001Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882746156,2026-12-21T19:52:26.156Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882806273,2026-12-21T19:53:26.273Z,4G (LTE),LTE,39171360,39178,153013,32,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882866410,2026-12-21T19:54:26.410Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882926616,2026-12-21T19:55:26.616Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797882986779,2026-12-21T19:56:26.779Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883046992,2026-12-21T19:57:26.992Z,4G (LTE),LTE,39171360,39178,153013,32,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883107277,2026-12-21T19:58:27.277Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883167405,2026-12-21T19:59:27.405Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883227724,2026-12-21T20:00:27.724Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883287992,2026-12-21T20:01:27.992Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883348197,2026-12-21T20:02:28.197Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883408453,2026-12-21T20:03:28.453Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883468652,2026-12-21T20:04:28.652Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883528803,2026-12-21T20:05:28.803Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883588916,2026-12-21T20:06:28.916Z,4G (LTE),LTE,39171360,39178,153013,32,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883649064,2026-12-21T20:07:29.064Z,4G (LTE),LTE,39171360,39178,153013,32,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883709266,2026-12-21T20:08:29.266Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797883769460,2026-12-21T20:09:29.460Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797883829666,2026-12-21T20:10:29.666Z,4G (LTE),LTE,39171360,39178,153013,32,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883889876,2026-12-21T20:11:29.876Z,4G (LTE),LTE,39171360,39178,153013,32,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797883950130,2026-12-21T20:12:30.130Z,4G (LTE),LTE,39171360,39178,153013,32,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884010480,2026-12-21T20:13:30.480Z,4G (LTE),LTE,39171360,39178,153013,32,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884070803,2026-12-21T20:14:30.803Z,4G (LTE),LTE,39171360,39178,153013,32,10,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884131135,2026-12-21T20:15:31.135Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884191457,2026-12-21T20:16:31.457Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884251729,2026-12-21T20:17:31.729Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884312047,2026-12-21T20:18:32.047Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884372374,2026-12-21T20:19:32.374Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884432607,2026-12-21T20:20:32.607Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884492808,2026-12-21T20:21:32.808Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884553094,2026-12-21T20:22:33.094Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884613357,2026-12-21T20:23:33.357Z,4G (LTE),LTE,39171360,39178,153013,32,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884673603,2026-12-21T20:24:33.603Z,4G (LTE),LTE,39171360,39178,153013,32,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884733800,2026-12-21T20:25:33.800Z,4G (LTE),LTE,39171360,39178,153013,32,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884794026,2026-12-21T20:26:34.026Z,4G (LTE),LTE,39171360,39178,153013,32,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797884854265,2026-12-21T20:27:34.265Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797884914476,2026-12-21T20:28:34.476Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797884974682,2026-12-21T20:29:34.682Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797885034959,2026-12-21T20:30:34.959Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797885095243,2026-12-21T20:31:35.243Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797885155523,2026-12-21T20:32:35.523Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797885215739,2026-12-21T20:33:35.739Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797885276009,2026-12-21T20:34:36.009Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797885336267,2026-12-21T20:35:36.267Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 9 straight scan(s)"
+1797885396585,2026-12-21T20:36:36.585Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797885456836,2026-12-21T20:37:36.836Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797885517062,2026-12-21T20:38:37.062Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797885577379,2026-12-21T20:39:37.379Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797885637702,2026-12-21T20:40:37.702Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797885697960,2026-12-21T20:41:37.960Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797885758223,2026-12-21T20:42:38.223Z,4G (LTE),LTE,39171360,39178,153013,32,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797885818454,2026-12-21T20:43:38.454Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797885878756,2026-12-21T20:44:38.756Z,4G (LTE),LTE,39171360,39178,153013,32,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797885939012,2026-12-21T20:45:39.012Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797885999293,2026-12-21T20:46:39.293Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797886059531,2026-12-21T20:47:39.531Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797886119789,2026-12-21T20:48:39.789Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797886180044,2026-12-21T20:49:40.044Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797886240301,2026-12-21T20:50:40.301Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797886300502,2026-12-21T20:51:40.502Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797886360909,2026-12-21T20:52:40.909Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797886421068,2026-12-21T20:53:41.068Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797886481251,2026-12-21T20:54:41.251Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797886541451,2026-12-21T20:55:41.451Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797886601682,2026-12-21T20:56:41.682Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797886661859,2026-12-21T20:57:41.859Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797886722047,2026-12-21T20:58:42.047Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797886782385,2026-12-21T20:59:42.385Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797886842664,2026-12-21T21:00:42.664Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797886902945,2026-12-21T21:01:42.945Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797886963192,2026-12-21T21:02:43.192Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 5 straight scan(s)"
+1797887023458,2026-12-21T21:03:43.458Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 6 straight scan(s)"
+1797887083744,2026-12-21T21:04:43.744Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 7 straight scan(s)"
+1797887144012,2026-12-21T21:05:44.012Z,4G (LTE),LTE,39171366,39178,153013,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 8 straight scan(s)"
+1797887204293,2026-12-21T21:06:44.293Z,4G (LTE),LTE,39171366,39178,153013,38,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887264626,2026-12-21T21:07:44.626Z,4G (LTE),LTE,39171366,39178,153013,38,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887324883,2026-12-21T21:08:44.883Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887385153,2026-12-21T21:09:45.153Z,4G (LTE),LTE,39171366,39178,153013,38,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887445395,2026-12-21T21:10:45.395Z,4G (LTE),LTE,39422250,39178,153993,42,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797887505647,2026-12-21T21:11:45.647Z,4G (LTE),LTE,39422250,39178,153993,42,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 2 straight scan(s)"
+1797887565804,2026-12-21T21:12:45.804Z,4G (LTE),LTE,39422250,39178,153993,42,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 3 straight scan(s)"
+1797887626147,2026-12-21T21:13:46.147Z,4G (LTE),LTE,39422250,39178,153993,42,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 4 straight scan(s)"
+1797887686349,2026-12-21T21:14:46.349Z,4G (LTE),LTE,39422250,39178,153993,42,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887746659,2026-12-21T21:15:46.659Z,4G (LTE),LTE,39422250,39178,153993,42,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887806881,2026-12-21T21:16:46.881Z,4G (LTE),LTE,39422250,39178,153993,42,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887867164,2026-12-21T21:17:47.164Z,4G (LTE),LTE,39422250,39178,153993,42,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887927367,2026-12-21T21:18:47.367Z,4G (LTE),LTE,39422250,39178,153993,42,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797887987731,2026-12-21T21:19:47.731Z,4G (LTE),LTE,39422250,39178,153993,42,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888047904,2026-12-21T21:20:47.904Z,4G (LTE),LTE,39171360,39178,153013,32,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888108197,2026-12-21T21:21:48.197Z,4G (LTE),LTE,39305996,39178,153539,12,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888168432,2026-12-21T21:22:48.432Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888228598,2026-12-21T21:23:48.598Z,4G (LTE),LTE,39171366,39178,153013,38,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888288783,2026-12-21T21:24:48.783Z,4G (LTE),LTE,39422256,39178,153993,48,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888348913,2026-12-21T21:25:48.913Z,4G (LTE),LTE,39171366,39178,153013,38,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888409175,2026-12-21T21:26:49.175Z,4G (LTE),LTE,39171366,39178,153013,38,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888469411,2026-12-21T21:27:49.411Z,4G (LTE),LTE,39171366,39178,153013,38,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888529723,2026-12-21T21:28:49.723Z,4G (LTE),LTE,39171366,39178,153013,38,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888590019,2026-12-21T21:29:50.019Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888650284,2026-12-21T21:30:50.284Z,4G (LTE),LTE,39171366,39178,153013,38,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888710553,2026-12-21T21:31:50.553Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888770842,2026-12-21T21:32:50.842Z,4G (LTE),LTE,39171366,39178,153013,38,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888831045,2026-12-21T21:33:51.045Z,4G (LTE),LTE,39171366,39178,153013,38,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888891330,2026-12-21T21:34:51.330Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797888951546,2026-12-21T21:35:51.546Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889011827,2026-12-21T21:36:51.827Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889072069,2026-12-21T21:37:52.069Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889132300,2026-12-21T21:38:52.300Z,4G (LTE),LTE,39171366,39178,153013,38,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889192455,2026-12-21T21:39:52.455Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889252711,2026-12-21T21:40:52.711Z,4G (LTE),LTE,39171366,39178,153013,38,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889313035,2026-12-21T21:41:53.035Z,4G (LTE),LTE,39171366,39178,153013,38,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889373164,2026-12-21T21:42:53.164Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889433444,2026-12-21T21:43:53.444Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889493731,2026-12-21T21:44:53.731Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889554042,2026-12-21T21:45:54.042Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889614148,2026-12-21T21:46:54.148Z,4G (LTE),LTE,39171366,39178,153013,38,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889674406,2026-12-21T21:47:54.406Z,4G (LTE),LTE,39171366,39178,153013,38,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889734549,2026-12-21T21:48:54.549Z,4G (LTE),LTE,115971396,39178,453013,68,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889794744,2026-12-21T21:49:54.744Z,4G (LTE),LTE,39171356,39178,153013,28,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889854908,2026-12-21T21:50:54.908Z,4G (LTE),LTE,39171356,39178,153013,28,1,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889915060,2026-12-21T21:51:55.060Z,4G (LTE),LTE,39171356,39178,153013,28,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797889975216,2026-12-21T21:52:55.216Z,4G (LTE),LTE,39171356,39178,153013,28,2,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890035426,2026-12-21T21:53:55.426Z,4G (LTE),LTE,39171346,39178,153013,18,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890095583,2026-12-21T21:54:55.583Z,4G (LTE),LTE,39171346,39178,153013,18,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890155727,2026-12-21T21:55:55.727Z,4G (LTE),LTE,39296540,39178,153502,28,6,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890215951,2026-12-21T21:56:55.951Z,4G (LTE),LTE,39296540,39178,153502,28,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890276253,2026-12-21T21:57:56.253Z,4G (LTE),LTE,39296540,39178,153502,28,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890336412,2026-12-21T21:58:56.412Z,4G (LTE),LTE,39259686,39178,153358,38,10,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890396721,2026-12-21T21:59:56.721Z,4G (LTE),LTE,115973148,39178,453020,28,9,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890457038,2026-12-21T22:00:57.038Z,4G (LTE),LTE,39181586,39178,153053,18,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890517304,2026-12-21T22:01:57.304Z,4G (LTE),LTE,39247900,39178,153312,28,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890577594,2026-12-21T22:02:57.594Z,4G (LTE),LTE,39247900,39178,153312,28,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890637638,2026-12-21T22:03:57.638Z,4G (LTE),LTE,39247900,39178,153312,28,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890677915,2026-12-21T22:04:37.915Z,4G (LTE),LTE,115981872,39178,453054,48,14,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890697806,2026-12-21T22:04:57.806Z,4G (LTE),LTE,39176476,39178,153033,28,5,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890757920,2026-12-21T22:05:57.920Z,4G (LTE),LTE,39181606,39178,153053,38,0,WATCH,"Fringe coverage, known tower: 0 neighbors reported on 1 straight scan(s)"
+1797890818018,2026-12-21T22:06:58.018Z,4G (LTE),LTE,116109360,39178,453552,48,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890878143,2026-12-21T22:07:58.143Z,4G (LTE),LTE,116109360,39178,453552,48,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890938299,2026-12-21T22:08:58.299Z,4G (LTE),LTE,116109360,39178,453552,48,4,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797890998426,2026-12-21T22:09:58.426Z,4G (LTE),LTE,116109350,39178,453552,38,8,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797891058537,2026-12-21T22:10:58.537Z,4G (LTE),LTE,115969046,39178,453004,22,7,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797891118650,2026-12-21T22:11:58.650Z,4G (LTE),LTE,116109334,39178,453552,22,3,SECURE,Mesh Verified: Multiple Neighbors Visible
+1797891178747,2026-12-21T22:12:58.747Z,4G (LTE),LTE,116109324,39178,453552,12,4,SECURE,Mesh Verified: Multiple Neighbors Visible
